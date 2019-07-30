@@ -2,6 +2,7 @@ Welcome to the SOSPython wiki!
 # Installing Python
 
 Get the latest version of Python from https://www.python.org/downloads/ 
+
 Click on `"Download Python"` button and download installer
 
 Windows installer will download `python-x.x.x.exe`. You need to run this .exe to install python. 
