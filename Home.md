@@ -1,6 +1,5 @@
 Welcome to the SOSPython wiki!
 # Installing Python
-Following are the steps to download and install the python.
 
 Get the latest version of Python from https://www.python.org/downloads/ 
 Click on `"Download Python"` button and download installer
