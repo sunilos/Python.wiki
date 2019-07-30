@@ -7,7 +7,7 @@ Let us see how you can make and run your first Python program using Notepad and 
 1. Extension of the file must be `.py`  
 1. Type print statement in this file: 
 1. `print("Hello Python")` 
-1. Save the file in c:\test folder.
+1. Save the file in `c:\`test folder.
 1. Run your program using the following command 
 1. c:\test>`python Hello.py`
 1. It will print` "Hello Python" ` at the command prompt.
