@@ -1,5 +1,4 @@
-Let's run our first python program “Hello Python”.  You can make your program by simple test editor or Python IDE like Visual Code editor.
-First program by simple text editor Notepad  
+# Create your first Python Program
 Let us see how you can make and run your first Python program using Notepad and command prompt:
 
 1. Create a folder called test at `c:` drive.  
