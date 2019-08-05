@@ -13,10 +13,5 @@
 * print(a)
 
 ## Type casting
-* x = 1 
-* y = 2.8 
-* z = 1j 
-* a = float(x)   #convert from int to float:
-* b = int(y)     #convert from float to int:
-* c = complex(x) #convert from int to complex:
-
+* print (x + y) #without type cast
+* print (int(x) + y) #after type cast
