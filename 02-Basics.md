@@ -13,5 +13,5 @@
 * print(a)
 
 ##Type casting
-print (x + y) #without type cast
-print (int(x) + y) #after type cast
+* print (x + y) #without type cast
+* print (int(x) + y) #after type cast
