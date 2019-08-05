@@ -1,10 +1,9 @@
-#Number
-##creating Integer variable
+# Number
+
+## creating Integer variable
 a = 10
 print(type(a))
-## Creating a variable with complex value
-c = 100+3j
-print(type(c))
+
 
 # String
 
