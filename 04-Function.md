@@ -1,5 +1,6 @@
 # Creating Function
 `def my_function()`
+
    `print("My Function")`
 
 ## Calling Function
@@ -7,4 +8,5 @@
 
 ## Passing Parameter inside the function
 `def my_function(name):`
+
    `return nane;  # return value`
